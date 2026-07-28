@@ -1,0 +1,619 @@
+/* =========================================
+   3D ADVANCED CSS DESIGN
+========================================= */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================================
+   Reset
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================================
+   Body
+========================================= */
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:
+    linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    color:#fff;
+    line-height:1.6;
+    overflow-x:hidden;
+    perspective:1200px;
+    position:relative;
+    padding:20px;
+}
+
+/* =========================================
+   Background Effects
+========================================= */
+
+body::before,
+body::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    filter:blur(90px);
+    z-index:0;
+}
+
+body::before{
+    width:350px;
+    height:350px;
+    background:#ffffff55;
+    top:-120px;
+    left:-120px;
+}
+
+body::after{
+    width:400px;
+    height:400px;
+    background:#764ba255;
+    bottom:-150px;
+    right:-150px;
+}
+
+/* =========================================
+   Main Container
+========================================= */
+
+.container{
+    width:90%;
+    max-width:850px;
+    margin:30px auto;
+
+    background:
+    rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    1px solid rgba(255,255,255,0.2);
+
+    padding:35px;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.25),
+    inset 0 0 15px rgba(255,255,255,0.15);
+
+    transform-style:preserve-3d;
+
+    animation:
+    float 5s ease-in-out infinite;
+
+    position:relative;
+    z-index:1;
+}
+
+/* =========================================
+   Floating Animation
+========================================= */
+
+@keyframes float{
+
+    0%{
+        transform:
+        translateY(0px)
+        rotateX(5deg)
+        rotateY(-5deg);
+    }
+
+    50%{
+        transform:
+        translateY(-10px)
+        rotateX(2deg)
+        rotateY(2deg);
+    }
+
+    100%{
+        transform:
+        translateY(0px)
+        rotateX(5deg)
+        rotateY(-5deg);
+    }
+}
+
+/* =========================================
+   Headings
+========================================= */
+
+h1,
+h2,
+h3{
+    text-align:center;
+    margin-bottom:25px;
+    color:#fff;
+    font-weight:700;
+    text-shadow:
+    0 4px 10px rgba(0,0,0,0.3);
+}
+
+h1{
+    font-size:42px;
+}
+
+h2{
+    font-size:34px;
+}
+
+h3{
+    font-size:26px;
+}
+
+/* =========================================
+   Labels
+========================================= */
+
+label{
+    display:block;
+    margin-bottom:10px;
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+}
+
+/* =========================================
+   Inputs
+========================================= */
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:16px 18px;
+
+    border:none;
+    outline:none;
+
+    border-radius:16px;
+
+    margin-bottom:20px;
+
+    background:
+    rgba(255,255,255,0.18);
+
+    color:#fff;
+
+    font-size:16px;
+
+    box-shadow:
+    inset 2px 2px 5px rgba(255,255,255,0.15),
+    inset -2px -2px 5px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+}
+
+/* =========================================
+   Placeholder
+========================================= */
+
+input::placeholder,
+textarea::placeholder{
+    color:#f1f1f1;
+}
+
+/* =========================================
+   Focus Effect
+========================================= */
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    background:
+    rgba(255,255,255,0.25);
+
+    box-shadow:
+    0 0 15px rgba(255,255,255,0.4),
+    inset 2px 2px 5px rgba(255,255,255,0.2);
+}
+
+/* =========================================
+   Select Option
+========================================= */
+
+select option{
+    color:#000;
+}
+
+/* =========================================
+   Textarea
+========================================= */
+
+textarea{
+    resize:none;
+    min-height:120px;
+}
+
+/* =========================================
+   Radio & Checkbox
+========================================= */
+
+.radio-group,
+.checkbox-group{
+    margin-bottom:20px;
+}
+
+.radio-group label,
+.checkbox-group label{
+    display:inline-block;
+    margin-right:18px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.radio-group input,
+.checkbox-group input{
+    width:auto;
+    margin-right:6px;
+    cursor:pointer;
+}
+
+/* =========================================
+   Button
+========================================= */
+
+button{
+    width:100%;
+    padding:18px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ffffff,
+    #dfe9f3
+    );
+
+    color:#333;
+
+    font-size:22px;
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* =========================================
+   Button Hover
+========================================= */
+
+button:hover{
+
+    transform:
+    translateY(-4px)
+    scale(1.02);
+
+    box-shadow:
+    0 14px 28px rgba(0,0,0,0.35);
+}
+
+/* =========================================
+   Links
+========================================= */
+
+a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    position:relative;
+}
+
+/* =========================================
+   Link Animation
+========================================= */
+
+a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-3px;
+    width:0%;
+    height:2px;
+    background:#fff;
+    transition:0.3s;
+}
+
+a:hover::after{
+    width:100%;
+}
+
+/* =========================================
+   Success Message
+========================================= */
+
+.success{
+
+    background:
+    rgba(0,255,0,0.15);
+
+    border:
+    1px solid rgba(0,255,0,0.3);
+
+    color:#fff;
+
+    padding:16px;
+
+    border-radius:16px;
+
+    margin-bottom:20px;
+
+    font-size:18px;
+    font-weight:600;
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* =========================================
+   Error Message
+========================================= */
+
+.fail{
+
+    background:
+    rgba(255,0,0,0.15);
+
+    border:
+    1px solid rgba(255,0,0,0.3);
+
+    color:#fff;
+
+    padding:16px;
+
+    border-radius:16px;
+
+    margin-bottom:20px;
+
+    font-size:18px;
+    font-weight:600;
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* =========================================
+   Error Text
+========================================= */
+
+.error{
+    color:#ffdddd;
+    font-size:14px;
+    margin-top:-10px;
+    margin-bottom:10px;
+}
+
+/* =========================================
+   Navbar
+========================================= */
+
+.navbar{
+
+    background:
+    rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(12px);
+
+    border:
+    1px solid rgba(255,255,255,0.2);
+
+    padding:18px 30px;
+
+    border-radius:20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:30px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.2);
+}
+
+.navbar h3{
+    margin:0;
+    color:#fff;
+}
+
+.navbar a{
+
+    background:
+    linear-gradient(
+    135deg,
+    #ff4d4d,
+    #ff0000
+    );
+
+    padding:10px 18px;
+
+    border-radius:12px;
+
+    color:#fff;
+}
+
+/* =========================================
+   Table Styling
+========================================= */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+
+    overflow:hidden;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.2);
+}
+
+table td{
+    border:
+    1px solid rgba(255,255,255,0.15);
+
+    padding:15px;
+
+    color:#fff;
+}
+
+table tr:nth-child(even){
+    background:
+    rgba(255,255,255,0.08);
+}
+
+table tr:hover{
+    background:
+    rgba(255,255,255,0.15);
+}
+
+/* =========================================
+   Download Button
+========================================= */
+
+.download-btn{
+
+    display:inline-block;
+
+    background:
+    linear-gradient(
+    135deg,
+    #28a745,
+    #1e7e34
+    );
+
+    color:#fff;
+
+    padding:10px 18px;
+
+    border-radius:12px;
+
+    font-weight:600;
+}
+
+/* =========================================
+   Login/Register Links
+========================================= */
+
+.login-link,
+.register-link{
+    text-align:center;
+    margin-top:20px;
+    font-size:18px;
+}
+
+/* =========================================
+   Responsive Design
+========================================= */
+
+@media(max-width:768px){
+
+    .container{
+        width:95%;
+        padding:25px;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    h1{
+        font-size:34px;
+    }
+
+    h2{
+        font-size:28px;
+    }
+
+    h3{
+        font-size:22px;
+    }
+
+    input,
+    select,
+    textarea{
+        font-size:15px;
+        padding:14px;
+    }
+
+    button{
+        font-size:18px;
+        padding:15px;
+    }
+
+    table td{
+        font-size:14px;
+        padding:12px;
+    }
+}
+
+/* =========================================
+   Mobile Design
+========================================= */
+
+@media(max-width:480px){
+
+    body{
+        padding:12px;
+    }
+
+    .container{
+        padding:20px;
+        border-radius:22px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+    h3{
+        font-size:20px;
+    }
+
+    input,
+    select,
+    textarea{
+        font-size:14px;
+    }
+
+    button{
+        font-size:16px;
+    }
+
+    .navbar{
+        padding:15px;
+    }
+}
